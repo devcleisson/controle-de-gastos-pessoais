@@ -20,8 +20,8 @@ Aplicação web para cadastrar gastos, acompanhar o orçamento mensal e visualiz
 ## Como rodar o projeto
 
 ```bash
-git clone https://github.com/devcleisson/controle-gastos.git
-cd controle-gastos
+git clone https://github.com/devcleisson/controle-de-gastos-pessoais.git
+cd controle-de-gastos-pessoais
 npm install
 npm run dev
 ```
